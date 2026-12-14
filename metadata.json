@@ -1,0 +1,6 @@
+{
+  "name": "IVANNA WORLD",
+  "description": "Universo digital privado creado por Isaac para Ivanna con cartas, recuerdos, jardín bioluminiscente, sorpresas, música y panel de administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

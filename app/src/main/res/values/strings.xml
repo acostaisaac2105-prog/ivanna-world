@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">IVANNA WORLD</string>
+    <string name="app_subtitle">DE ISAAC PARA IVANNA</string>
+    <string name="action_enter">ENTRAR</string>
+    <string name="action_sign_in">Iniciar sesión</string>
+    <string name="action_recover_password">¿Olvidaste tu contraseña?</string>
+    <string name="action_send_recovery">Enviar enlace de recuperación</string>
+    <string name="action_sign_out">Cerrar sesión</string>
+    <string name="action_save">Guardar cambios</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_refresh">Sincronizar</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="label_password">Contraseña</string>
+    <string name="cd_toggle_password">Mostrar u ocultar contraseña</string>
+    <string name="cd_open_menu">Abrir menú de navegación</string>
+    <string name="cd_cosmic_flower">Flor azul bioluminiscente</string>
+    <string name="cd_play_pause">Reproducir o pausar música</string>
+    <string name="cd_next_track">Siguiente canción</string>
+    <string name="cd_prev_track">Canción anterior</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_letters">Cartas</string>
+    <string name="nav_memories">Recuerdos</string>
+    <string name="nav_garden">Jardín virtual</string>
+    <string name="nav_surprises">Sorpresas</string>
+    <string name="nav_music">Música</string>
+    <string name="nav_calendar">Calendario especial</string>
+    <string name="nav_my_space">Mi espacio</string>
+    <string name="nav_settings">Configuración</string>
+    <string name="nav_admin">Panel de Isaac</string>
+    <string name="error_invalid_email">Ingresa un correo electrónico válido.</string>
+    <string name="error_invalid_password">La contraseña debe tener al menos 6 caracteres.</string>
+    <string name="error_backend_not_configured">Configura SUPABASE_URL y SUPABASE_ANON_KEY en el panel de Secrets para conectar con tu universo privado.</string>
+</resources>
